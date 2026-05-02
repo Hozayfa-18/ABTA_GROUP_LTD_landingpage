@@ -7,7 +7,7 @@ const stats = [
 
 export default function Stats() {
   return (
-    <section className="border-t border-border bg-card py-20 px-6">
+    <section id="stats" className="border-t border-border bg-card py-20 px-6">
       <div className="mx-auto max-w-5xl">
         <div className="grid grid-cols-2 gap-x-6 gap-y-12 md:grid-cols-4">
           {stats.map((stat, index) => (
