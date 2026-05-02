@@ -9,7 +9,7 @@ const benefits = [
 
 export default function Benefits() {
   return (
-    <section className="border-t border-border bg-background py-32 px-6">
+    <section id="benefits" className="border-t border-border bg-background py-32 px-6">
       <div className="mx-auto grid max-w-5xl grid-cols-1 items-center gap-16 md:grid-cols-[1.3fr_0.7fr]">
         <div>
           <SectionLabel>Why Choose Us</SectionLabel>
