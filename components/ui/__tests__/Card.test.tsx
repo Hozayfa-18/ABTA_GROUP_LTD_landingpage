@@ -14,6 +14,6 @@ describe('Card', () => {
 
   it('adds elevated shadow when elevated is true', () => {
     const { container } = render(<Card elevated>Content</Card>)
-    expect(container.firstChild).toHaveClass('shadow-md')
+    expect(container.firstChild).toHaveClass('shadow-lg')
   })
 })

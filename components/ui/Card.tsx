@@ -18,7 +18,7 @@ export default function Card({
       className={`
         rounded-lg border border-border bg-card p-8
         ${accentTop ? 'border-t-2 border-t-accent' : ''}
-        ${elevated ? 'shadow-md' : 'shadow-sm'}
+        ${elevated ? 'shadow-lg' : 'shadow-sm'}
         ${hoverEffect ? 'transition-all duration-200 ease-out hover:shadow-md hover:border-border-hover hover:bg-muted/30' : ''}
         ${className}
       `}
