@@ -6,12 +6,14 @@ const playfair = Playfair_Display({
   subsets: ['latin'],
   variable: '--font-playfair',
   display: 'swap',
+  preload: false,
 })
 
 const sourceSans = Source_Sans_3({
   subsets: ['latin'],
   variable: '--font-source-sans',
   display: 'swap',
+  preload: false,
 })
 
 const ibmMono = IBM_Plex_Mono({
@@ -19,6 +21,7 @@ const ibmMono = IBM_Plex_Mono({
   weight: ['400', '500'],
   variable: '--font-ibm-mono',
   display: 'swap',
+  preload: false,
 })
 
 export const metadata: Metadata = {
