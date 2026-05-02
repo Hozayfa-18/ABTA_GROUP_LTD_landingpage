@@ -2,6 +2,7 @@ import Navbar from '@/components/layout/Navbar'
 import Hero from '@/components/sections/Hero'
 import About from '@/components/sections/About'
 import Programs from '@/components/sections/Programs'
+import Benefits from '@/components/sections/Benefits'
 
 export default function Home() {
   return (
@@ -11,6 +12,7 @@ export default function Home() {
         <Hero />
         <About />
         <Programs />
+        <Benefits />
       </main>
     </>
   )
