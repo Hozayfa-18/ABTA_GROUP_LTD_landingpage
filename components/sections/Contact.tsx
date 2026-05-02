@@ -1,3 +1,5 @@
+'use client'
+
 import SectionLabel from '@/components/ui/SectionLabel'
 
 export default function Contact() {
@@ -19,6 +21,7 @@ export default function Contact() {
 
         <form
           className="mt-10 space-y-4 text-left"
+          onSubmit={(e) => e.preventDefault()}
           noValidate
         >
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
