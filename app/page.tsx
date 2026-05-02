@@ -6,6 +6,7 @@ import Benefits from '@/components/sections/Benefits'
 import Stats from '@/components/sections/Stats'
 import Testimonials from '@/components/sections/Testimonials'
 import FAQ from '@/components/sections/FAQ'
+import Contact from '@/components/sections/Contact'
 
 export default function Home() {
   return (
@@ -19,6 +20,7 @@ export default function Home() {
         <Stats />
         <Testimonials />
         <FAQ />
+        <Contact />
       </main>
     </>
   )
