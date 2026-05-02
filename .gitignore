@@ -37,3 +37,6 @@ next-env.d.ts
 
 # Superpowers brainstorm sessions
 .superpowers/
+
+# Git worktrees
+.worktrees/
