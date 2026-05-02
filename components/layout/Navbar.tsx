@@ -26,7 +26,7 @@ export default function Navbar() {
               { key: 'contact', href: '#contact' },
             ] as const
           ).map(({ key, href }) => (
-            <li key={href}>
+            <li key={key}>
               <a
                 href={href}
                 className="font-sans text-sm font-medium tracking-[0.05em] text-muted-foreground transition-colors duration-200 hover:text-foreground"
@@ -43,6 +43,7 @@ export default function Navbar() {
               <button
                 key={lang}
                 onClick={() => toggle(lang)}
+                aria-pressed={locale === lang}
                 className={`rounded px-2.5 py-1 font-mono text-xs font-medium uppercase tracking-[0.08em] transition-colors duration-150 ${
                   locale === lang
                     ? 'bg-foreground text-background'
