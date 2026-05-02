@@ -54,7 +54,7 @@ export default function Contact() {
             />
           </div>
           <button
-            type="button"
+            type="submit"
             className="inline-flex min-h-[44px] w-full items-center justify-center rounded-md bg-accent px-8 py-3 font-sans text-sm font-medium tracking-[0.06em] text-accent-foreground transition-all duration-200 ease-out hover:-translate-y-0.5 hover:bg-accent-secondary hover:shadow-md active:translate-y-0 sm:w-auto"
           >
             Send Message
