@@ -20,13 +20,23 @@ pnpm dev          # start dev server on http://localhost:3000
 pnpm build        # production build
 pnpm start        # serve production build
 pnpm lint         # ESLint
-pnpm type-check   # tsc --noEmit
+pnpm test         # Jest (all tests)
+pnpm test:watch   # Jest in watch mode
 ```
 
 ## Architecture
 
-App Router conventions apply — pages live under `app/`, shared UI under `components/`, static assets under `public/`.
+Single-page layout: `app/page.tsx` assembles all section components in order. `app/layout.tsx` loads Google Fonts via `next/font/google` and applies CSS variable names to the body.
 
-Tailwind is the sole styling mechanism — no CSS modules or styled-components. Use Tailwind utility classes directly in JSX; extract repeated patterns into components, not custom CSS classes.
+**Component structure:**
+- `components/ui/` — shared primitives: `SectionLabel`, `Button`, `Card`
+- `components/layout/` — `Navbar` (sticky, anchor links)
+- `components/sections/` — one file per page section: `Hero`, `About`, `Programs`, `Benefits`, `Stats`, `Testimonials`, `FAQ`, `Contact`
 
-All components are server components by default; add `"use client"` only when browser APIs or React state are needed.
+**Design tokens:** CSS custom properties defined in `app/globals.css` (`--background`, `--accent`, `--border`, etc.), extended into Tailwind via `tailwind.config.ts`. Always use token-based classes (`bg-accent`, `text-foreground`) — never raw hex values.
+
+**Font families:** `font-serif` (Playfair Display), `font-sans` (Source Sans 3), `font-mono` (IBM Plex Mono). All map to CSS variables set by `next/font`.
+
+**Server vs client:** All components are server components by default. Only `FAQ.tsx` uses `"use client"` (accordion state) and `Contact.tsx` (form `onSubmit`).
+
+**Tests:** `components/ui/__tests__/` and `components/sections/__tests__/`. Tests use `@testing-library/react` + `aria-*` attribute assertions (not CSS visibility, which jsdom cannot compute).
